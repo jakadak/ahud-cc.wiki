@@ -8,7 +8,3 @@
 [Transparent viewmodel](https://github.com/jakadak/ahud-cc/wiki/Transparent-viewmodel)  
 [Edit colors](https://github.com/jakadak/ahud-cc/wiki/Colors)  
 [Creators.tf buttons at non sv_pure -1 servers](https://github.com/jakadak/ahud-cc/wiki/creators.tf-buttons-on-all-servers)
-  
-[Screenshots (complete)](https://github.com/jakadak/ahud-cc/wiki/Screenshots-complete)  
-[Credits](https://github.com/jakadak/ahud-cc/wiki/Credits)  
-[Change log](https://pastebin.com/raw/D3f63S5e)  
