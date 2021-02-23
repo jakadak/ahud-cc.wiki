@@ -11,6 +11,6 @@
 [net_graphproportionalfont 0 fix](https://github.com/jakadak/ahud-cc/wiki/net_graphproportionalfont-0-fix)
 
   
-[Screenshots (complete)](https://github.com/jakadak/ahud-cc/wiki/Screenshots-complete)  
+[Screenshots (complete)](https://imgur.com/a/zPrf6Iw)  
 [Credits](https://github.com/jakadak/ahud-cc/wiki/Credits)  
 [Change log](https://pastebin.com/raw/D3f63S5e)  
