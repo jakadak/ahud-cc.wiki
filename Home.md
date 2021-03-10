@@ -7,7 +7,7 @@
 [Hitmarker](https://github.com/jakadak/ahud-cc/wiki/Hitmarker)  
 [Transparent viewmodel](https://github.com/jakadak/ahud-cc/wiki/Transparent-viewmodel)  
 [Edit colors](https://github.com/jakadak/ahud-cc/wiki/Colors)  
-[Creators.tf buttons at non sv_pure -1 servers](https://github.com/jakadak/ahud-cc/wiki/creators.tf-buttons-on-all-servers)
+[Creators.tf buttons at non sv_pure -1 servers](https://github.com/jakadak/ahud-cc/wiki/creators.tf-buttons-on-all-servers)  
 [net_graphproportionalfont 0 fix](https://github.com/jakadak/ahud-cc/wiki/net_graphproportionalfont-0-fix)
 
   
