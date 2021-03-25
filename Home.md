@@ -9,6 +9,7 @@
 [Edit colors](https://github.com/jakadak/ahud-cc/wiki/Colors)  
 [Creators.tf buttons at non sv_pure -1 servers](https://github.com/jakadak/ahud-cc/wiki/creators.tf-buttons-on-all-servers)  
 [net_graphproportionalfont 0 fix](https://github.com/jakadak/ahud-cc/wiki/net_graphproportionalfont-0-fix)
+[Original Loudout\Armory panel](https://github.com/jakadak/ahud-cc/wiki/Original-Loudout%5CArmory-panel)
 
   
 [Screenshots (complete)](https://imgur.com/a/zPrf6Iw)  
