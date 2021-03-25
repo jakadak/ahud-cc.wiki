@@ -1,0 +1,1 @@
+Copy [this](https://raw.githubusercontent.com/n0kk/ahud/master/resource/ui/charinfoloadoutsubpanel.res) script and replace 📄`resource/ui/charinfoloadoutsubpanel.res` original code.
