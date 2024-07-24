@@ -12,5 +12,4 @@
 [Original Loudout/Armory panel](https://github.com/jakadak/ahud-cc/wiki/Original-Loudout%5CArmory-panel)  
   
 [Screenshots (complete)](https://imgur.com/a/zPrf6Iw)  
-[Credits](https://github.com/jakadak/ahud-cc/wiki/Credits)  
 [Change log](https://pastebin.com/raw/D3f63S5e)  
