@@ -7,4 +7,4 @@
 [Edit colors](https://github.com/jakadak/ahud-cc/wiki/Colors)  
   
   
-Old: [Creators.tf buttons at non sv_pure -1 servers](https://github.com/jakadak/ahud-cc/wiki/creators.tf-buttons-on-all-servers), [net_graphproportionalfont 0 fix](https://github.com/jakadak/ahud-cc/wiki/net_graphproportionalfont-0-fix), [Old Change log](https://pastebin.com/raw/D3f63S5e) 
+Old: [net_graphproportionalfont 0 fix](https://github.com/jakadak/ahud-cc/wiki/net_graphproportionalfont-0-fix), [Old Change log](https://pastebin.com/raw/D3f63S5e) 
