@@ -1,4 +1,4 @@
-[Screenshots](https://imgur.com/a/zPrf6Iw)  
+[Screenshots](https://imgur.com/gallery/ahud-cc-9npCWPa)  
 [Installation](https://github.com/jakadak/ahud-cc/wiki/Installation)  
 
 [Crosshair](https://github.com/jakadak/ahud-cc/wiki/Crosshair)  
