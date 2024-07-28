@@ -1,5 +1,4 @@
-[Screenshots](https://imgur.com/a/QQvA4dr)  
-[Screenshots (complete)](https://imgur.com/a/zPrf6Iw)  
+[Screenshots](https://imgur.com/a/zPrf6Iw)  
 
 [Installation](https://github.com/jakadak/ahud-cc/wiki/Installation)  
 
