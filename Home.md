@@ -7,4 +7,4 @@
 [Edit colors](https://github.com/jakadak/ahud-cc/wiki/Colors)  
   
   
-Old: [net_graphproportionalfont 0 fix](https://github.com/jakadak/ahud-cc/wiki/net_graphproportionalfont-0-fix), [Old Change log](https://pastebin.com/raw/D3f63S5e) 
+[net_graphproportionalfont 0 fix](https://github.com/jakadak/ahud-cc/wiki/net_graphproportionalfont-0-fix)
